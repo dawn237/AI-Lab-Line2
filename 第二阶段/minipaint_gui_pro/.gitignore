@@ -1,0 +1,32 @@
+# miniPaint 本体（自己下载解压到 env/miniPaint-master）
+env/
+
+# 每次运行的产物
+output/
+
+# 模型生成的文件（每次覆盖，不入库）
+data/content/generated.jsonl
+data/trace/trace.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# 虚拟环境
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
+
+# 密钥：绝对不要提交
+api.txt
+.env
+*.key
+*.pem
+
+# 系统
+.DS_Store
+Thumbs.db
